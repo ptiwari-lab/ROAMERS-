@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-display: var(--font-bricolage), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  /* Cool, airy canvas */
+  --color-canvas: #f6f8fc;
+  --color-surface: #ffffff;
+  --color-line: #e3e8f2;
+  --color-line-strong: #cbd3e3;
+
+  /* Deep navy ink (typography) */
+  --color-ink: #202b46;
+  --color-ink-soft: #46516d;
+  --color-ink-muted: #646e88;
+
+  /* Turquoise: positive states, financial progress ("brand" kept for existing components) */
+  --color-brand-50: #e9faf7;
+  --color-brand-100: #c9f2ea;
+  --color-brand-200: #97e4d6;
+  --color-brand-300: #5dd2bf;
+  --color-brand-400: #33c6b0;
+  --color-brand-500: #20bfa9;
+  --color-brand-600: #12907f;
+  --color-brand-700: #0e7366;
+  --color-brand-800: #0d5c53;
+  --color-brand-900: #0c4a44;
+
+  /* Coral: primary actions and highlights */
+  --color-coral-50: #fff2f0;
+  --color-coral-100: #ffe0dc;
+  --color-coral-200: #ffc0b9;
+  --color-coral-300: #ff9a90;
+  --color-coral-400: #ff8075;
+  --color-coral-500: #ff6b5e;
+  --color-coral-600: #d93d30; /* button fill: white text passes WCAG AA */
+  --color-coral-700: #b5322a;
+  --color-coral-800: #8f2923;
+
+  /* Ocean blue: navigation and important information */
+  --color-ocean-50: #eef4ff;
+  --color-ocean-100: #dbe7fe;
+  --color-ocean-200: #bcd3fd;
+  --color-ocean-300: #8db4fb;
+  --color-ocean-400: #5b93f8;
+  --color-ocean-500: #3478f6;
+  --color-ocean-600: #1f62e0;
+  --color-ocean-700: #1a4fb5;
+  --color-ocean-800: #1b438f;
+
+  /* Sunshine: attention and travel highlights */
+  --color-sun-50: #fff8e8;
+  --color-sun-100: #ffefc7;
+  --color-sun-200: #ffe29a;
+  --color-sun-300: #ffd577;
+  --color-sun-400: #ffc857;
+  --color-sun-500: #f2ad1f;
+  --color-sun-700: #8a5a00;
+  --color-sun-800: #6e4800;
+
+  /* Navy surfaces (footer, dark sections) */
+  --color-navy-800: #202b46;
+  --color-navy-900: #161e33;
+
+  --radius-card: 1.25rem;
+  --shadow-card: 0 1px 2px rgb(32 43 70 / 0.04), 0 6px 20px -8px rgb(32 43 70 / 0.08);
+  --shadow-lift: 0 2px 6px rgb(32 43 70 / 0.06), 0 18px 40px -12px rgb(32 43 70 / 0.18);
+  --shadow-pop: 0 10px 30px -10px rgb(255 107 94 / 0.45);
+
+  --animate-fade-up: fade-up 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+html {
+  background: var(--color-canvas);
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-feature-settings: "ss01", "cv11";
+}
+
+::selection {
+  background: var(--color-coral-100);
+  color: var(--color-ink);
+}
+
+/* Respect reduced motion everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Lift on hover for interactive cards. */
+.card-lift { transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
+.card-lift:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+
+/* Headings use the display face; body text stays in Plus Jakarta Sans. */
+@layer base {
+  h1, h2 { font-family: var(--font-display); }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "tripsplit",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:db": "node supabase/tests/rls.test.mjs",
+    "test:group": "node supabase/tests/group-travel.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:route": "node --test src/lib/route.test.ts",
+    "test:ui": "node tests/ui/demo-route.mjs",
+    "test:money": "node --test src/lib/expenses/engine.test.ts",
+    "test:ui:expenses": "node tests/ui/demo-expenses.mjs",
+    "test:settlement": "node --test src/lib/settlement/engine.test.ts",
+    "test:ui:settlement": "node tests/ui/demo-settlement.mjs",
+    "test:analytics": "node --test src/lib/analytics/engine.test.ts",
+    "test:budget": "node --test src/lib/group/budget.test.ts",
+    "test:ui:crawl": "node tests/ui/crawl.mjs",
+    "test:ui:analytics": "node tests/ui/demo-analytics.mjs",
+    "preview:local": "node scripts/preview-local.mjs",
+    "test:e2e": "node tests/e2e/live-journey.mjs",
+    "test:e2e:group": "node tests/e2e/group-journey.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "lucide-react": "^1.88.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.2",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "playwright": "^1.65.2",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

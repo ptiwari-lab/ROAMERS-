@@ -1,0 +1,338 @@
+{
+  "goa": {
+    "file": "/images/goa.webp",
+    "title": "Rocks on Palolem Beach South Goa.jpg",
+    "author": "Vachary",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rocks_on_Palolem_Beach_South_Goa.jpg"
+  },
+  "manali": {
+    "file": "/images/manali.webp",
+    "title": "Solang Snow Green Serene.jpg",
+    "author": "Anshul24Sharma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Solang_Snow_Green_Serene.jpg"
+  },
+  "ladakh": {
+    "file": "/images/ladakh.webp",
+    "title": "Pangong Tso in eastern Ladakh(Changthang).jpg",
+    "author": "Stanzin1945",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pangong_Tso_in_eastern_Ladakh(Changthang).jpg"
+  },
+  "hero": {
+    "file": "/images/hero.webp",
+    "title": "Pangong Tso, Ladakh, India.tif",
+    "author": "Maitra",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pangong_Tso,_Ladakh,_India.tif"
+  },
+  "jaipur": {
+    "file": "/images/jaipur.webp",
+    "title": "20191218 Pałac Wiatrów w Jaipurze 1129 9124.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20191218_Pa%C5%82ac_Wiatr%C3%B3w_w_Jaipurze_1129_9124.jpg"
+  },
+  "udaipur": {
+    "file": "/images/udaipur.webp",
+    "title": "20191207 Lake Pichola, City Palace, Udaipur, 1516 7254.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20191207_Lake_Pichola,_City_Palace,_Udaipur,_1516_7254.jpg"
+  },
+  "varanasi": {
+    "file": "/images/varanasi.webp",
+    "title": "Boats at sunrise Ganges River Varanasi Uttar Pradesh Schwiki.jpg",
+    "author": "Schwiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boats_at_sunrise_Ganges_River_Varanasi_Uttar_Pradesh_Schwiki.jpg"
+  },
+  "rishikesh": {
+    "file": "/images/rishikesh.webp",
+    "title": "Laxman Jhula Bridge.jpg",
+    "author": "Dey.sandip",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laxman_Jhula_Bridge.jpg"
+  },
+  "kerala": {
+    "file": "/images/kerala.webp",
+    "title": "Nedumudy - Houseboat.jpg",
+    "author": "Ingo Mehling",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nedumudy_-_Houseboat.jpg"
+  },
+  "coorg": {
+    "file": "/images/coorg.webp",
+    "title": "Paddy Hills Inakanahalli Coorg Nov24 A7CR 04454.jpg",
+    "author": "Timothy A. Gonsalves",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paddy_Hills_Inakanahalli_Coorg_Nov24_A7CR_04454.jpg"
+  },
+  "hampi": {
+    "file": "/images/hampi.webp",
+    "title": "Complex of Virupaksha Temple, Hampi (04).jpg",
+    "author": "iMahesh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Complex_of_Virupaksha_Temple,_Hampi_(04).jpg"
+  },
+  "munnar": {
+    "file": "/images/munnar.webp",
+    "title": "Munnar tea garden Nov-2026 1.jpg",
+    "author": "Joydeep Chakraborty",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Munnar_tea_garden_Nov-2026_1.jpg"
+  },
+  "auth": {
+    "file": "/images/auth.webp",
+    "title": "Munnar tea garden Nov-2026 3.jpg",
+    "author": "Joydeep Chakraborty",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Munnar_tea_garden_Nov-2026_3.jpg"
+  },
+  "andaman": {
+    "file": "/images/andaman.webp",
+    "title": "Havelock Island, Radhanagar Beach, tropical bliss, Andaman Islands.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Havelock_Island,_Radhanagar_Beach,_tropical_bliss,_Andaman_Islands.jpg"
+  },
+  "amritsar": {
+    "file": "/images/amritsar.webp",
+    "title": "Hamandir Sahib (Golden Temple).jpg",
+    "author": "Oleg Yunakov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamandir_Sahib_(Golden_Temple).jpg"
+  },
+  "darjeeling": {
+    "file": "/images/darjeeling.webp",
+    "title": "Ropeway, Darjeeling, Photo-2.jpg",
+    "author": "JyotiPN",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ropeway,_Darjeeling,_Photo-2.jpg"
+  },
+  "mumbai": {
+    "file": "/images/mumbai.webp",
+    "title": "Gateway Of India.jpg",
+    "author": "Joe Ravi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gateway_Of_India.jpg"
+  },
+  "delhi": {
+    "file": "/images/delhi.webp",
+    "title": "India Gate, New Delhi from West.jpg",
+    "author": "Nikhilb239",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:India_Gate,_New_Delhi_from_West.jpg"
+  },
+  "agra": {
+    "file": "/images/agra.webp",
+    "title": "Aks The Reflection Taj Mahal.jpg",
+    "author": "Antrix3",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aks_The_Reflection_Taj_Mahal.jpg"
+  },
+  "kedarnath": {
+    "file": "/images/kedarnath.webp",
+    "title": "The kedarnath temple and himalyas .jpg",
+    "author": "Mohit_devli",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_kedarnath_temple_and_himalyas_.jpg"
+  },
+  "spiti": {
+    "file": "/images/spiti.webp",
+    "title": "Kee monastery Spiti Valley (edited).jpg",
+    "author": "Kulbhushan Singh Suryawanshi (derivative work: Aristeas)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kee_monastery_Spiti_Valley_(edited).jpg"
+  },
+  "dhankar": {
+    "file": "/images/dhankar.webp",
+    "title": "Dhankar Gompa, Spiti.jpg",
+    "author": "Deepank Ranka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhankar_Gompa,_Spiti.jpg"
+  },
+  "jaisalmer": {
+    "file": "/images/jaisalmer.webp",
+    "title": "Sam Dunes Camels in Rajasthan.JPG",
+    "author": "Coolgama",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sam_Dunes_Camels_in_Rajasthan.JPG"
+  },
+  "camping": {
+    "file": "/images/camping.webp",
+    "title": "Camping in the himalaya.jpg",
+    "author": "Ksuryawanshi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camping_in_the_himalaya.jpg"
+  },
+  "trekking": {
+    "file": "/images/trekking.webp",
+    "title": "Machermo, Hikers, Nepal.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Machermo,_Hikers,_Nepal.jpg"
+  },
+  "wildlife": {
+    "file": "/images/wildlife.webp",
+    "title": "080 Bengal tiger in Ranthambore National Park Photo by Giles Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:080_Bengal_tiger_in_Ranthambore_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  "roadtrip": {
+    "file": "/images/roadtrip.webp",
+    "title": "Rainbow from Rohtang pass road, 3.jpg",
+    "author": "Yann Forget",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainbow_from_Rohtang_pass_road,_3.jpg"
+  },
+  "food": {
+    "file": "/images/food.webp",
+    "title": "Indian vegetarian thali in Paris, France.jpg",
+    "author": "Dev Jadiya",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_vegetarian_thali_in_Paris,_France.jpg"
+  },
+  "oldgoa": {
+    "file": "/images/oldgoa.webp",
+    "title": "Front Elevation of Basilica of Bom Jesus.jpg",
+    "author": "iMahesh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_Elevation_of_Basilica_of_Bom_Jesus.jpg"
+  },
+  "kashmir": {
+    "file": "/images/kashmir.webp",
+    "title": "Dal Lake Hazratbal Srinagar.jpg",
+    "author": "Suhail Skindar Sofi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg"
+  },
+  "meghalaya": {
+    "file": "/images/meghalaya.webp",
+    "title": "Living root bridges of Nongriat village in East Khasi Hills district, Meghalaya JEG7387.jpg",
+    "author": "PJeganathan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Living_root_bridges_of_Nongriat_village_in_East_Khasi_Hills_district,_Meghalaya_JEG7387.jpg"
+  },
+  "mysore": {
+    "file": "/images/mysore.webp",
+    "title": "Mysore palace gate.jpg",
+    "author": "Rijin S",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mysore_palace_gate.jpg"
+  },
+  "ooty": {
+    "file": "/images/ooty.webp",
+    "title": "Tea Monarch Aramby Ooty Nilgiris Mar21 A7C 00293.jpg",
+    "author": "Timothy A. Gonsalves",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tea_Monarch_Aramby_Ooty_Nilgiris_Mar21_A7C_00293.jpg"
+  },
+  "sikkim": {
+    "file": "/images/sikkim.webp",
+    "title": "Gangtok View Point, Gangtok, Sikkim.jpg",
+    "author": "Prabhat114",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gangtok_View_Point,_Gangtok,_Sikkim.jpg"
+  },
+  "pushkar": {
+    "file": "/images/pushkar.webp",
+    "title": "20191214 Ghaty nad Jeziorem Puszkar 1501 8513.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20191214_Ghaty_nad_Jeziorem_Puszkar_1501_8513.jpg"
+  },
+  "gokarna": {
+    "file": "/images/gokarna.webp",
+    "title": "PXL 20260103 054657562.MP Paradise beach gokarna Paradise Beach Trail, Gokarna, Karnataka 581326 15.jpg",
+    "author": "Sourabh.biswas003",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PXL_20260103_054657562.MP_Paradise_beach_gokarna_Paradise_Beach_Trail,_Gokarna,_Karnataka_581326_15.jpg"
+  },
+  "auli": {
+    "file": "/images/auli.webp",
+    "title": "Kuanri Pass, Uttarakhand, 4300m.jpg",
+    "author": "Ashwani Kumar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuanri_Pass,_Uttarakhand,_4300m.jpg"
+  },
+  "khajuraho": {
+    "file": "/images/khajuraho.webp",
+    "title": "Lakshmana Temple in Khajuraho.jpg",
+    "author": "Chetansoni",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshmana_Temple_in_Khajuraho.jpg"
+  },
+  "tawang": {
+    "file": "/images/tawang.webp",
+    "title": "Tawang Monastery from a distance.jpg",
+    "author": "Chandrasen31",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tawang_Monastery_from_a_distance.jpg"
+  },
+  "trail": {
+    "file": "/images/trail.webp",
+    "title": "Himalaya Beauty (228755377).jpg",
+    "author": "Pratik Chopade",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalaya_Beauty_(228755377).jpg"
+  },
+  "jodhpur": {
+    "file": "/images/jodhpur.webp",
+    "title": "20191210 Mehrangarh Fort, Jodhpur 1016 7834.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20191210_Mehrangarh_Fort,_Jodhpur_1016_7834.jpg"
+  },
+  "kutch": {
+    "file": "/images/kutch.webp",
+    "title": "White salt desert at Rann of Kutch.jpg",
+    "author": "Prof Ranga Sai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:White_salt_desert_at_Rann_of_Kutch.jpg"
+  }
+}
