@@ -9,7 +9,7 @@ import { randomUUID as uuid } from "node:crypto";
 const MIG = new URL("../../supabase/migrations", import.meta.url).pathname;
 const CLEANUP = readFileSync(new URL("./cleanup.sql", import.meta.url), "utf8");
 let pass = 0, fail = 0;
-const ok = (c, m) => { c ? pass++ : fail++; console.log(`${c ? "  ✓" : "  ✗"} ${m}`); };
+const ok = (c, m) => { if (c) pass++; else fail++; console.log(`${c ? "  ✓" : "  ✗"} ${m}`); };
 
 async function freshDb() {
   const db = new PGlite();
@@ -38,7 +38,6 @@ async function seed({ db, as }) {
     ($2,'roamers-e2e-abc-bala@example.test','{"full_name":"ROAMERS Test Bala"}'),
     ($3,'priya@gmail.com','{"full_name":"Priya"}'), ($4,'arjun@gmail.com','{"full_name":"Arjun"}')`, [T1, T2, R1, R2]);
   const trip = async (uid, name) => (await as(uid, "select create_trip($1,'Mumbai','Goa','2027-01-04','2027-01-11','INR') as id", [name]))[0].id;
-  const join_ = async (uid, t) => { const [{ invite_code }] = await as(uid === T1 || uid === T2 ? T1 : R1, "select invite_code from trips where id=$1", [t]).catch(() => [{}]); return as(uid, "select join_trip($1)", [invite_code]); };
   const P = (...ids) => JSON.stringify(ids.map((id) => ({ user_id: id })));
   const expense = (uid, t, payer, people) => as(uid, "select save_expense($1,null,'Dinner',100000,'food','2027-01-05',null,$2,'equal','paid',$3::jsonb,null)", [t, payer, P(...people)]);
 
@@ -97,7 +96,7 @@ const refuses = async (label, mutate) => {
   ok(err !== null && /Stopped/.test(err) && JSON.stringify(before) === JSON.stringify(after), `${label} → refuses, deletes nothing ("${err?.split(".")[0]}")`);
 };
 console.log("Refuses when real data is mixed in");
-await refuses("a real person joined a test trip", async ({ as, db }, s) => {
+await refuses("a real person joined a test trip", async ({ as }, s) => {
   const [{ invite_code }] = await as(s.T1, "select invite_code from trips where id=$1", [s.TT]); await as(s.R2, "select join_trip($1)", [invite_code]);
 });
 await refuses("a test account joined a real trip", async ({ as }, s) => { await as(s.T2, "select join_trip($1)", [s.rc]); });

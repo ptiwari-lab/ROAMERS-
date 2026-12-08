@@ -2,6 +2,14 @@
 
 _Last updated: 8 Dec 2026 · Phases 1–8, visual redesign, ROAMERS rebrand (in progress), final compliance audit; live Supabase still to be connected; NOT deployed_
 
+## Real Supabase verification (8 Dec 2026)
+
+- **Connected:** `.env.local` has the real project URL + publishable key (format checks pass, no secret key, ignored by Git). All 17 tables and the migration-8 function exist; anonymous reads are refused; sign-in answers (`invalid_credentials` for a made-up account); no Supabase errors in browser or server logs.
+- **Signed-in workflows: BLOCKED** because Supabase's **Confirm email** is ON. The real-project test refuses to create accounts while it's on (confirmation emails to test addresses would bounce, which can get a project's email sending restricted). Nothing has been written to the real database.
+- **Ready to run:** `node --env-file=.env.local tests/real-supabase/journey.mjs` (with `npm run dev` running). It covers 12 workflows with labelled test accounts (`roamers-e2e-<run>-…@example.test`, names "… Test") and one private trip "ROAMERS TEST <run> Konkan". Validated on the local stand-in: 51/51 checks, 3 runs after fixes.
+- **Cleanup:** `tests/real-supabase/cleanup.sql` (run in Supabase → SQL Editor). One transaction; refuses and deletes nothing if real data is mixed in. Proven on local Postgres by `node tests/real-supabase/cleanup.test.mjs` (19/19).
+- **Fixed:** `npm run preview:local` now overrides `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` too, so the stand-in build can never pick up the real key from `.env.local` (verified: the build contains neither the real host nor the key).
+
 ## Final compliance audit (8 Dec 2026)
 
 Audited against the requirements as quoted in the build prompts (the original PS document itself is not in this folder, so section numbers couldn't be checked line by line).

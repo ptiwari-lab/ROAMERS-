@@ -22,7 +22,7 @@ const TRIP = `ROAMERS TEST ${RUN} Konkan`;
 const TZ = "Asia/Kolkata"; // new trips default to this time zone
 const results = []; // { step, status, detail }
 let pass = 0, fail = 0;
-const ok = (c, m) => { c ? pass++ : fail++; console.log(`${c ? "  ✓" : "  ✗"} ${m}`); return c; };
+const ok = (c, m) => { if (c) pass++; else fail++; console.log(`${c ? "  ✓" : "  ✗"} ${m}`); return c; };
 const record = (step, status, detail = "") => { results.push({ step, status, detail }); };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -48,8 +48,13 @@ const ist = (d = new Date()) => {
   return { date: `${p.year}-${p.month}-${p.day}`, time: `${p.hour}:${p.minute}` };
 };
 const plusDays = (date, n) => { const d = new Date(`${date}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
-/** Wait until a new minute has started, so "now" (to the minute) is strictly after earlier joins. */
-const nextMinute = async () => { const s = new Date().getSeconds(); await sleep((61 - s) * 1000); return ist(); };
+/** Waits until the first whole minute strictly after `afterMs` has begun, and returns it (trip time zone, HH:MM). */
+const minuteAfter = async (afterMs) => {
+  const boundary = Math.floor(afterMs / 60000) * 60000 + 60000; // next HH:MM:00 after the event
+  await sleep(Math.max(0, boundary + 1500 - Date.now()));
+  return { ...ist(new Date(boundary)), ms: boundary };
+};
+const clock = (ms) => new Date(ms).toLocaleTimeString("en-GB", { timeZone: TZ });
 
 const browser = await chromium.launch();
 const errors = [];
@@ -162,7 +167,7 @@ async function finish(aborted = false) {
 
 const asha = await person("Asha"), bala = await person("Bala"), chitra = await person("Chitra", { width: 390, height: 844 }), dev = await person("Dev");
 const today = ist().date;
-let tripPath = "", tripId = "", code = "", t1 = "", r = "";
+let tripPath = "", tripId = "", code = "", t1 = "", t1ms = 0, balaJoinedMs = 0, r = "";
 
 await step(1, "Sign-up, log-in and profile creation", async () => {
   await signUp(asha);
@@ -212,6 +217,7 @@ await step(4, "Second account joins", async () => {
   await go(bala, `/join/${code}`);
   await bala.page.getByRole("button", { name: /Join/ }).first().click();
   await bala.page.waitForURL(/\/trips\/[0-9a-f-]{36}/, { timeout: 20000 });
+  balaJoinedMs = Date.now();
   ok(bala.page.url().includes(tripPath), "Bala joined via the invite link");
 }, { critical: true });
 
@@ -256,7 +262,8 @@ await step(7, "Travel mode change persists", async () => {
 });
 
 await step(8, "Expenses: equal and exact splits (+ planned)", async () => {
-  t1 = (await nextMinute()).time; // strictly after Asha and Bala joined
+  ({ time: t1, ms: t1ms } = await minuteAfter(balaJoinedMs)); // strictly after Asha and Bala joined
+  console.log(`  · Bala joined ${clock(balaJoinedMs)} → expenses timed ${t1}`);
   await go(asha, `${tripPath}/expenses`);
   await addExpense(asha, { title: "TEST Fuel", amount: "999.99", date: today, time: t1, people: ["Asha", "Bala"], category: "transport" });
   await addExpense(asha, { title: "TEST Homestay", amount: "1500", date: today, time: t1, payer: "Bala", exact: { Asha: "1000", Bala: "500" }, category: "stay" });
@@ -272,10 +279,12 @@ await step(8, "Expenses: equal and exact splits (+ planned)", async () => {
 
 await step(9, "Late joiner and early leaver rules", async () => {
   await signUp(chitra);
+  ok(Date.now() > t1ms, `Chitra joins after the ${t1} expenses (now ${clock(Date.now())})`);
   await go(chitra, `/join/${code}`);
   await chitra.page.getByRole("button", { name: /Join/ }).first().click();
   await chitra.page.waitForURL(/\/trips\/[0-9a-f-]{36}/, { timeout: 20000 });
-  ok(true, `Chitra (on a phone) joined after the ${t1} expenses`);
+  const chitraJoinedMs = Date.now();
+  ok(true, `Chitra (on a phone) joined at ${clock(chitraJoinedMs)}`);
   await go(bala, `${tripPath}/expenses`);
   await bala.page.getByRole("button", { name: "Add expense" }).first().click();
   await dialog(bala.page).locator("#exp-date").fill(today);
@@ -283,7 +292,8 @@ await step(9, "Late joiner and early leaver rules", async () => {
   const cb = dialog(bala.page).getByRole("checkbox", { name: /Chitra/ });
   ok((await cb.count()) === 1 && !(await cb.isChecked()) && !(await cb.isEnabled()), `late joiner: Chitra can't be put on a ${t1} expense by a regular member`);
   await dialog(bala.page).getByRole("button", { name: "Cancel" }).click();
-  const t2 = (await nextMinute()).time;
+  const { time: t2 } = await minuteAfter(chitraJoinedMs);
+  console.log(`  · Chitra joined ${clock(chitraJoinedMs)} → her expense timed ${t2}`);
   await go(chitra, `${tripPath}/expenses`);
   await addExpense(chitra, { title: "TEST Boat ride", amount: "300", date: today, time: t2, category: "activities" });
   await go(asha, `${tripPath}/expenses`);
